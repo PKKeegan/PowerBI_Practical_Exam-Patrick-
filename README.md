@@ -72,15 +72,26 @@ The report was structured into **three main pages**:
 - **Table Visual** – Top Customers by Sales with conditional formatting (red for low profit).  
 - **Multi-row Card** – Displays KPIs such as Avg. Sales per Customer, High-Value Customers, and Profitability.  
 
-📌 *Screenshot Placeholder: Customer Insights Page*  
+ *Screenshot Placeholder: Customer Insights Page*  
 ![Customer Insights](screenshots/Customer_Insights.PNG)
 
 ---
 
+##  Row-Level Security (RLS)
+To ensure secure and relevant data access, RLS was implemented:
+- **US Manager Role** – Restricted to view only US-based sales and customers.  
+- **Europe Manager Role** – Restricted to view only Europe-based data.  
+
+📷 Example (Europe Role Applied):  
+![Europe Role Screenshot](./screenshots/europe.png)
+
+---
+
 ## Key Insights
-- **94.8% of Sales came from Bikes** – indicating high product concentration risk.  
-- Outlier transactions significantly skew overall sales distribution.  
-- Certain regions show lower profitability despite high sales volumes.  
+- **94.8% of Sales came from Bikes** – indicating high product concentration risk.   
+- Customers with **professional careers** contributed the **highest profits**, indicating a strong link between career level and purchasing power.  
+- Customers with at least a **Bachelor’s degree** were consistently among the **top contributors to overall profitability**, highlighting education as a strong predictor of high-value segments.  
+- Regional sales analysis showed that **North America led in total revenue**, while **Europe showed higher average profit per customer**.
 
 ---
 
