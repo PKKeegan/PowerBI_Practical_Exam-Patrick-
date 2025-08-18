@@ -25,7 +25,7 @@ The objective is to create a clean **star schema model**, apply **DAX measures**
 - Implemented a **star schema** with `Sales Fact` table at the center, connected to `Product`, `Customer`, and `Date` dimension tables.  
 - Relationships were carefully validated to avoid circular dependencies.  
 
-📌 *Screenshot Placeholder: Data Model*  
+ *Screenshot Placeholder: Data Model*  
 ![Data Model](screenshots/Model_Relationships.PNG)
 
 ---
@@ -52,7 +52,7 @@ The report was structured into **three main pages**:
 - **Map** – Sales by Country/State with bubble size for Quantity; drill-down enabled to City.  
 - **Slicers** – Year, Category, and Region (sync enabled across all pages).  
 
-📌 *Screenshot Placeholder: Sales Overview Page*  
+ *Screenshot Placeholder: Sales Overview Page*  
 ![Sales Overview](screenshots/Sales_Preview.PNG)
 
 ---
@@ -63,7 +63,7 @@ The report was structured into **three main pages**:
 - **Decomposition Tree** – Analyze Sales by Category → Subcategory → Product.  
 - **Bookmarks** – Switch views between **Top Performers** and **Bottom Performers**.  
 
-📌 *Screenshot Placeholder: Product Analysis Page*  
+ *Screenshot Placeholder: Product Analysis Page*  
 ![Product Analysis](screenshots/product_analysis.PNG)
 
 ---
@@ -82,8 +82,8 @@ To ensure secure and relevant data access, RLS was implemented:
 - **US Manager Role** – Restricted to view only US-based sales and customers.  
 - **Europe Manager Role** – Restricted to view only Europe-based data.  
 
-📷 Example (Europe Role Applied):  
-![Europe Role Screenshot](./screenshots/europe.png)
+ Example (Europe Role Applied):  
+![Europe Role Screenshot](screenshots/europe.png)
 
 ---
 
@@ -112,7 +112,7 @@ To ensure secure and relevant data access, RLS was implemented:
 - [x] Sales Overview Page → `screenshots/Sales_Preview.PNG`  
 - [x] Product Analysis Page → `screenshots/product_analysis.PNG`  
 - [x] Customer Insights Page → `screenshots/Customer_Insights.PNG`
-- [x] Europe Role Screenshot → `/screenshots/europe.png`  
+- [x] Europe Role Screenshot → `screenshots/europe.png`  
 
 
 ---
