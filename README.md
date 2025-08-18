@@ -26,7 +26,7 @@ The objective is to create a clean **star schema model**, apply **DAX measures**
 - Relationships were carefully validated to avoid circular dependencies.  
 
 📌 *Screenshot Placeholder: Data Model*  
-![Data Model](screenshots/Model Relationships.PNG)
+![Data Model](screenshots/Model_Relationships.PNG)
 
 ---
 
@@ -97,8 +97,7 @@ The report was structured into **three main pages**:
 
 ## Screenshots
 
-- [x] Data Model → `screenshots/Model Relatationships.PNG`  
-- [x] Measures → `screenshots/measures.png`  
+- [x] Data Model → `screenshots/Model_Relatationships.PNG`   
 - [x] Sales Overview Page → `screenshots/Sales_Preview.PNG`  
 - [x] Product Analysis Page → `screenshots/product_analysis.PNG`  
 - [x] Customer Insights Page → `screenshots/Customer_Insights.PNG`  
