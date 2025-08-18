@@ -83,7 +83,7 @@ To ensure secure and relevant data access, RLS was implemented:
 - **Europe Manager Role** – Restricted to view only Europe-based data.  
 
  Example (Europe Role Applied):  
-![Europe Role Screenshot](screenshots/europe.png)
+![Europe Role Screenshot](screenshots/europe.PNG)
 
 ---
 
@@ -112,7 +112,7 @@ To ensure secure and relevant data access, RLS was implemented:
 - [x] Sales Overview Page → `screenshots/Sales_Preview.PNG`  
 - [x] Product Analysis Page → `screenshots/product_analysis.PNG`  
 - [x] Customer Insights Page → `screenshots/Customer_Insights.PNG`
-- [x] Europe Role Screenshot → `screenshots/europe.png`  
+- [x] Europe Role Screenshot → `screenshots/europe.PNG`  
 
 
 ---
