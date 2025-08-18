@@ -53,7 +53,7 @@ The report was structured into **three main pages**:
 - **Slicers** – Year, Category, and Region (sync enabled across all pages).  
 
 📌 *Screenshot Placeholder: Sales Overview Page*  
-![Sales Overview](screenshots/sales_preview.PNG)
+![Sales Overview](screenshots/sales_Preview.PNG)
 
 ---
 
