@@ -53,7 +53,7 @@ The report was structured into **three main pages**:
 - **Slicers** – Year, Category, and Region (sync enabled across all pages).  
 
 📌 *Screenshot Placeholder: Sales Overview Page*  
-![Sales Overview](screenshots/sales_Preview.PNG)
+![Sales Overview](screenshots/Sales_Preview.PNG)
 
 ---
 
@@ -111,7 +111,9 @@ To ensure secure and relevant data access, RLS was implemented:
 - [x] Data Model → `screenshots/Model_Relatationships.PNG`   
 - [x] Sales Overview Page → `screenshots/Sales_Preview.PNG`  
 - [x] Product Analysis Page → `screenshots/product_analysis.PNG`  
-- [x] Customer Insights Page → `screenshots/Customer_Insights.PNG`  
+- [x] Customer Insights Page → `screenshots/Customer_Insights.PNG`
+- [x] Europe Role Screenshot → `/screenshots/europe.png`  
+
 
 ---
 
