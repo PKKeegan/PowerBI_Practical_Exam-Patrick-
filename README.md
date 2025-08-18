@@ -26,7 +26,7 @@ The objective is to create a clean **star schema model**, apply **DAX measures**
 - Relationships were carefully validated to avoid circular dependencies.  
 
 📌 *Screenshot Placeholder: Data Model*  
-![Data Model](screenshots/data_model.png)
+![Data Model](screenshots/Model Relationships.PNG)
 
 ---
 
@@ -38,8 +38,7 @@ Key DAX measures created:
 - **Outlier Profiling** = `PERCENTILEX.INC ( ALL ( 'Sales' ), 'Sales'[SalesAmount], 0.99 )`
 - **Profit Margin** = `DIVIDE([Total Profit], [Total Sales], 0)`
 
-📌 *Screenshot Placeholder: Measures in Power BI*  
-![Measures](screenshots/measures.png)
+
 
 ---
 
@@ -54,7 +53,7 @@ The report was structured into **three main pages**:
 - **Slicers** – Year, Category, and Region (sync enabled across all pages).  
 
 📌 *Screenshot Placeholder: Sales Overview Page*  
-![Sales Overview](screenshots/sales_overview.png)
+![Sales Overview](screenshots/sales_preview.PNG)
 
 ---
 
@@ -65,7 +64,7 @@ The report was structured into **three main pages**:
 - **Bookmarks** – Switch views between **Top Performers** and **Bottom Performers**.  
 
 📌 *Screenshot Placeholder: Product Analysis Page*  
-![Product Analysis](screenshots/product_analysis.png)
+![Product Analysis](screenshots/product_analysis.PNG)
 
 ---
 
@@ -74,7 +73,7 @@ The report was structured into **three main pages**:
 - **Multi-row Card** – Displays KPIs such as Avg. Sales per Customer, High-Value Customers, and Profitability.  
 
 📌 *Screenshot Placeholder: Customer Insights Page*  
-![Customer Insights](screenshots/customer_insights.png)
+![Customer Insights](screenshots/Customer_Insights.PNG)
 
 ---
 
@@ -98,11 +97,11 @@ The report was structured into **three main pages**:
 
 ## Screenshots
 
-- [x] Data Model → `screenshots/data_model.png`  
+- [x] Data Model → `screenshots/Model Relatationships.PNG`  
 - [x] Measures → `screenshots/measures.png`  
-- [x] Sales Overview Page → `screenshots/sales_overview.png`  
-- [x] Product Analysis Page → `screenshots/product_analysis.png`  
-- [x] Customer Insights Page → `screenshots/customer_insights.png`  
+- [x] Sales Overview Page → `screenshots/Sales_Preview.PNG`  
+- [x] Product Analysis Page → `screenshots/product_analysis.PNG`  
+- [x] Customer Insights Page → `screenshots/Customer_Insights.PNG`  
 
 ---
 
